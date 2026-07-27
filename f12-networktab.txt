@@ -1,0 +1,3956 @@
+{
+  "log": {
+    "version": "1.2",
+    "creator": {
+      "name": "Firefox",
+      "version": "140.13.0"
+    },
+    "browser": {
+      "name": "Firefox",
+      "version": "140.13.0"
+    },
+    "pages": [
+      {
+        "id": "page_1",
+        "pageTimings": {
+          "onContentLoad": -15151,
+          "onLoad": -15141
+        },
+        "startedDateTime": "2026-07-27T13:36:30.141-07:00",
+        "title": "http://localhost:5965/barcodegenerator"
+      }
+    ],
+    "entries": [
+      {
+        "startedDateTime": "2026-07-27T13:36:30.141-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:36:35.148-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:36:40.159-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:36:45.167-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:36:50.175-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:36:55.272-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:00.280-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 1,
+          "receive": 0
+        },
+        "time": 1,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:05.285-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:10.294-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:15.378-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:20.387-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:23.186-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=webui&_0.8226322753969115",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "Priority",
+              "value": "u=0"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "webui"
+            },
+            {
+              "name": "_0.8226322753969115",
+              "value": ""
+            }
+          ],
+          "headersSize": 421
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "16025"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 16025,
+            "text": "{\"version\": \"2.1.0.192\", \"printer_selected\": 6, \"hostname\": \"RAD1-N32787\", \"username\": \"jarnewho\", \"ipaddress\": \"10.95.229.193\", \"barcodegenflags\": \"385\", \"restrictedlabelregex\": \"\", \"printer\": [{\"uid\": 1, \"printmonprinterobject\": \"ZDesigner GX430t\", \"config_selected\": \"1\", \"description\": \"Locally Attached Printer\", \"linestatus\": false, \"remote\": false, \"flags\": 0, \"statustext\": \"Windows Printer Object Not Found\", \"jobs\": 0, \"image\": \"1\", \"config\": [{\"uid\": 1, \"friendlyname\": \"ASIN/B00/X00 (Standard)\", \"pacnumber\": \"PAC10250\", \"labelsize\": \"1-1/4\\\" x 2\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"11\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 2, \"friendlyname\": \"Red ISD/frX\", \"pacnumber\": \"PAC10463\", \"labelsize\": \"2\\\" x 3\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"Red\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"15\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 3, \"friendlyname\": \"Shipping Label (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Peel-off, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 4, \"friendlyname\": \"ASIN/B00/X00 (Goldfish)\", \"pacnumber\": \"PAC10590\", \"labelsize\": \"1-1/4\\\" x 2\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"Gold/Yellow\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"13\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 5, \"friendlyname\": \"Carrier/Gaylord (Auto SLAM rolls)\", \"pacnumber\": \"PAC10156\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"2800\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"19\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 6, \"friendlyname\": \"ASIN/B00/X00 (1\\\" x 3\\\")\", \"pacnumber\": \"PAC10846\", \"labelsize\": \"1\\\" x 3\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"81\", \"barcodegen\": true, \"labelmaker\": true}]},{\"uid\": 14, \"printmonprinterobject\": \"ZDesigner ZT410\", \"config_selected\": \"2\", \"description\": \"Locally Attached Printer\", \"linestatus\": false, \"remote\": false, \"flags\": 0, \"statustext\": \"Windows Printer Object Not Found\", \"jobs\": 0, \"image\": \"4\", \"config\": [{\"uid\": 1, \"friendlyname\": \"Red ISD/frX\", \"pacnumber\": \"PAC10463\", \"labelsize\": \"2\\\" x 3\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"Red\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"15\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 2, \"friendlyname\": \"Shipping Label (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Peel-off, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 3, \"friendlyname\": \"Carrier/Gaylord (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Rewind, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 4, \"friendlyname\": \"Shipping Label (tear-off, large gap)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 5, \"friendlyname\": \"Shipping Label (UPS WorldShip)\", \"pacnumber\": \"PAC10137\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"27\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 6, \"friendlyname\": \"SIOC\", \"pacnumber\": \"PAC10238\", \"labelsize\": \"6\\\" x 12\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Mark Sensing\", \"image\": \"0\", \"barcodegen\": true, \"labelmaker\": true}]},{\"uid\": 2, \"printmonprinterobject\": \"ZDesigner ZM600\", \"config_selected\": \"1\", \"description\": \"Locally Attached Printer\", \"linestatus\": false, \"remote\": false, \"flags\": 0, \"statustext\": \"Windows Printer Object Not Found\", \"jobs\": 0, \"image\": \"2\", \"config\": [{\"uid\": 1, \"friendlyname\": \"Red ISD/frX\", \"pacnumber\": \"PAC10463\", \"labelsize\": \"2\\\" x 3\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"Red\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"15\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 2, \"friendlyname\": \"Shipping Label (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Peel-off, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 3, \"friendlyname\": \"Shipping Label (tear-off, large gap)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 4, \"friendlyname\": \"Carrier/Gaylord (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Rewind, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 5, \"friendlyname\": \"Shipping Label (UPS WorldShip)\", \"pacnumber\": \"PAC10137\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"27\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 6, \"friendlyname\": \"SIOC\", \"pacnumber\": \"PAC10238\", \"labelsize\": \"6\\\" x 12\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Mark Sensing\", \"image\": \"0\", \"barcodegen\": true, \"labelmaker\": true}]},{\"uid\": 3, \"printmonprinterobject\": \"ZDesigner GX420d\", \"config_selected\": \"1\", \"description\": \"Locally Attached Printer\", \"linestatus\": false, \"remote\": false, \"flags\": 0, \"statustext\": \"Windows Printer Object Not Found\", \"jobs\": 0, \"image\": \"9\", \"config\": [{\"uid\": 1, \"friendlyname\": \"PSlip (Standard 4\\\" x 365' roll)\", \"pacnumber\": \"PAC20475\", \"labelsize\": \"4\\\" x 6-1/16\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"approximately 722\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Cutter, Continuous\", \"image\": \"23\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 2, \"friendlyname\": \"Pslip\", \"pacnumber\": \"PAC10403\", \"labelsize\": \"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Cutter, Continuous\", \"image\": \"0\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 3, \"friendlyname\": \"Pslip\", \"pacnumber\": \"PAC10732\", \"labelsize\": \"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Transfer, Cutter, Continuous\", \"image\": \"0\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 4, \"friendlyname\": \"Pslip\", \"pacnumber\": \"PAC10338\", \"labelsize\": \"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Mark Sensing\", \"image\": \"0\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 5, \"friendlyname\": \"Pslip\", \"pacnumber\": \"PAC10371\", \"labelsize\": \"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Transfer, Tear-off, Mark Sensing\", \"image\": \"0\", \"barcodegen\": true, \"labelmaker\": true}]},{\"uid\": 4, \"printmonprinterobject\": \"ZDesigner GX420t\", \"config_selected\": \"1\", \"description\": \"Locally Attached Printer\", \"linestatus\": false, \"remote\": false, \"flags\": 0, \"statustext\": \"Windows Printer Object Not Found\", \"jobs\": 0, \"image\": \"10\", \"config\": [{\"uid\": 1, \"friendlyname\": \"Giftwrap Gift Card (Standard)\", \"pacnumber\": \"GFT10146 and PAC10765\", \"labelsize\": \"3-5/8\\\" x 6-9/16\\\"\", \"labelsperbox\": \"1500\", \"labelsperroll\": \"\", \"mediacolor\": \"White with orange smiley\", \"mediatypetext\": \"Thermal Transfer, Tear-off, Web Sensing\", \"image\": \"78\", \"barcodegen\": true, \"labelmaker\": true}]},{\"uid\": 5, \"printmonprinterobject\": \"ZDesigner ZM400\", \"config_selected\": \"1\", \"description\": \"Locally Attached Printer\", \"linestatus\": false, \"remote\": false, \"flags\": 0, \"statustext\": \"Windows Printer Object Not Found\", \"jobs\": 0, \"image\": \"3\", \"config\": [{\"uid\": 1, \"friendlyname\": \"Red ISD/frX\", \"pacnumber\": \"PAC10463\", \"labelsize\": \"2\\\" x 3\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"Red\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"15\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 2, \"friendlyname\": \"Shipping Label (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Peel-off, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 3, \"friendlyname\": \"Shipping Label (tear-off, large gap)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 4, \"friendlyname\": \"Carrier/Gaylord (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Rewind, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 5, \"friendlyname\": \"Shipping Label (UPS WorldShip)\", \"pacnumber\": \"PAC10137\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"27\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 6, \"friendlyname\": \"SIOC\", \"pacnumber\": \"PAC10238\", \"labelsize\": \"6\\\" x 12\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Mark Sensing\", \"image\": \"0\", \"barcodegen\": true, \"labelmaker\": true}]},{\"uid\": 6, \"printmonprinterobject\": \"ZD620\", \"config_selected\": \"2\", \"description\": \"Locally Attached Printer\", \"linestatus\": true, \"remote\": false, \"flags\": 0, \"statustext\": \"Windows Printer Object: ZDesigner ZD620-300dpi ZPL Attributes:  Port Name: USB001 Driver Name: ZDesigner ZD620-300dpi ZPL Queued Jobs: 0 Status Values: 0\", \"jobs\": 0, \"image\": \"82\", \"config\": [{\"uid\": 1, \"friendlyname\": \"4\\\" Continuous Pslip\", \"pacnumber\": \"PAC20475\", \"labelsize\": \"4\\\" x 6-1/16\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"approximately 722\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Cutter, Continuous\", \"image\": \"23\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 2, \"friendlyname\": \"ASIN/B00/X00 (Standard)\", \"pacnumber\": \"PAC10250\", \"labelsize\": \"1-1/4\\\" x 2\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"11\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 3, \"friendlyname\": \"Carrier/Gaylord (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Rewind, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 4, \"friendlyname\": \"ASIN/B00/X00 (1\\\" x 3\\\")\", \"pacnumber\": \"PAC10846\", \"labelsize\": \"1\\\" x 3\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"81\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 5, \"friendlyname\": \"Carrier/Gaylord (Auto SLAM rolls)\", \"pacnumber\": \"PAC10156\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"2800\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"19\", \"barcodegen\": true, \"labelmaker\": true}]},{\"uid\": 7, \"printmonprinterobject\": \"ZDesigner ZT411\", \"config_selected\": \"1\", \"description\": \"Locally Attached Printer\", \"linestatus\": false, \"remote\": false, \"flags\": 0, \"statustext\": \"Windows Printer Object Not Found\", \"jobs\": 0, \"image\": \"4\", \"config\": [{\"uid\": 1, \"friendlyname\": \"Carrier/Gaylord (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Rewind, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 2, \"friendlyname\": \"Shipping Label (Large Gap, Peel-Off)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Peel-off, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 3, \"friendlyname\": \"Shipping Label (Large Gap, Tear-Off)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 4, \"friendlyname\": \"ASIN/B00/X00 (1\\\" x 3\\\")\", \"pacnumber\": \"PAC10846\", \"labelsize\": \"1\\\" x 3\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"81\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 5, \"friendlyname\": \"ASIN/B00/X00 (Standard)\", \"pacnumber\": \"PAC10250\", \"labelsize\": \"1-1/4\\\" x 2\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"11\", \"barcodegen\": true, \"labelmaker\": true}]},{\"uid\": 8, \"printmonprinterobject\": \"ZD420\", \"config_selected\": \"1\", \"description\": \"Locally Attached Printer\", \"linestatus\": false, \"remote\": false, \"flags\": 0, \"statustext\": \"Windows Printer Object Not Found\", \"jobs\": 0, \"image\": \"84\", \"config\": [{\"uid\": 1, \"friendlyname\": \"Carrier/Gaylord (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Rewind, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true}]},{\"uid\": 9, \"printmonprinterobject\": \"ZD621\", \"config_selected\": \"2\", \"description\": \"Locally Attached Printer\", \"linestatus\": false, \"remote\": false, \"flags\": 0, \"statustext\": \"Windows Printer Object Not Found\", \"jobs\": 0, \"image\": \"83\", \"config\": [{\"uid\": 1, \"friendlyname\": \"4\\\" Continuous Pslip\", \"pacnumber\": \"PAC20475\", \"labelsize\": \"4\\\" x 6-1/16\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"approximately 722\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Cutter, Continuous\", \"image\": \"23\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 2, \"friendlyname\": \"ASIN/B00/X00 (Standard)\", \"pacnumber\": \"PAC10250\", \"labelsize\": \"1-1/4\\\" x 2\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"11\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 3, \"friendlyname\": \"Carrier/Gaylord (Standard)\", \"pacnumber\": \"PAC10161\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Rewind, Web Sensing\", \"image\": \"17\", \"barcodegen\": true, \"labelmaker\": true},{\"uid\": 4, \"friendlyname\": \"ASIN/B00/X00 (1\\\" x 3\\\")\", \"pacnumber\": \"PAC10846\", \"labelsize\": \"1\\\" x 3\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"1000\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Tear-off, Web Sensing\", \"image\": \"81\", \"barcodegen\": true, \"labelmaker\": false},{\"uid\": 5, \"friendlyname\": \"Carrier/Gaylord (Auto SLAM rolls)\", \"pacnumber\": \"PAC10156\", \"labelsize\": \"4\\\" x 6\\\"\", \"labelsperbox\": \"\", \"labelsperroll\": \"2800\", \"mediacolor\": \"White\", \"mediatypetext\": \"Thermal Direct, Rewind, Web Sensing\", \"image\": \"19\", \"barcodegen\": true, \"labelmaker\": true}]}]}"
+          },
+          "redirectURL": "",
+          "headersSize": 231,
+          "bodySize": 16256
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 11,
+          "receive": 0
+        },
+        "time": 11,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:23.202-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/printer?action=print&type=barcode&data=416c77617973&text=4e6576657220416761696e&quantity=1&badgeid=14767357&desc=&seq=1020148766",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "action",
+              "value": "print"
+            },
+            {
+              "name": "type",
+              "value": "barcode"
+            },
+            {
+              "name": "data",
+              "value": "416c77617973"
+            },
+            {
+              "name": "text",
+              "value": "4e6576657220416761696e"
+            },
+            {
+              "name": "quantity",
+              "value": "1"
+            },
+            {
+              "name": "badgeid",
+              "value": "14767357"
+            },
+            {
+              "name": "desc",
+              "value": ""
+            },
+            {
+              "name": "seq",
+              "value": "1020148766"
+            }
+          ],
+          "headersSize": 497
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 51,
+          "receive": 0
+        },
+        "time": 51,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:25.404-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:30.714-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:35.731-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:40.743-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:45.750-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:50.765-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 1,
+          "receive": 0
+        },
+        "time": 1,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:37:55.767-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 1
+        },
+        "time": 1,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:00.778-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:05.786-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 1,
+          "receive": 0
+        },
+        "time": 1,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:10.801-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:15.807-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:20.823-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:25.835-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:30.851-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:35.863-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:40.870-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 1,
+          "receive": 0
+        },
+        "time": 1,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:45.884-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:50.899-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:38:55.909-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": 0,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 0,
+          "receive": 0
+        },
+        "time": 0,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      },
+      {
+        "startedDateTime": "2026-07-27T13:39:00.915-07:00",
+        "request": {
+          "bodySize": 0,
+          "method": "GET",
+          "url": "http://localhost:5965/status?type=labelmaker",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Host",
+              "value": "localhost:5965"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US,en;q=0.5"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:5965/barcodegenerator"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            }
+          ],
+          "cookies": [],
+          "queryString": [
+            {
+              "name": "type",
+              "value": "labelmaker"
+            }
+          ],
+          "headersSize": 391
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Access-Control-Allow-Methods",
+              "value": "GET, POST, OPTIONS"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Expires",
+              "value": "0"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Content-Length",
+              "value": "5"
+            }
+          ],
+          "cookies": [],
+          "content": {
+            "mimeType": "text/html",
+            "size": 5,
+            "text": "valid"
+          },
+          "redirectURL": "",
+          "headersSize": 227,
+          "bodySize": 232
+        },
+        "cache": {},
+        "timings": {
+          "blocked": -1,
+          "dns": 0,
+          "connect": 0,
+          "ssl": 0,
+          "send": 0,
+          "wait": 1,
+          "receive": 0
+        },
+        "time": 1,
+        "_securityState": "insecure",
+        "serverIPAddress": "127.0.0.1",
+        "connection": "5965",
+        "pageref": "page_1"
+      }
+    ]
+  }
+}

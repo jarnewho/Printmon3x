@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Printmon 3 - Pokedex Mode</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #0a0a14;
+            color: #e0e0e0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 13px;
+            min-height: 100vh;
+            padding: 16px;
+        }
+
+        #pm3-header {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+            margin-bottom: 20px;
+            padding: 10px 18px 18px;
+            border-bottom: 1px solid #1e1e3a;
+        }
+
+        .pm3-logo-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pm3-logo {
+            font-size: 44px;
+            line-height: 1;
+            font-weight: 1000;
+            letter-spacing: 1px;
+            color: #ffcb05;
+            -webkit-text-stroke: 3px #2a4b9b;
+            text-shadow:
+                0 2px 0 #1b2d5c,
+                0 0 18px rgba(255, 203, 5, 0.25);
+            transform: skew(-8deg);
+            font-family: "Trebuchet MS", "Arial Black", sans-serif;
+        }
+
+        .pm3-tagline {
+            font-size: 12px;
+            color: #9db8ff;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .pm3-logo-wrap {
+            position: relative;
+        }
+
+        .pm3-peccymon {
+            width: 118px;
+            height: 118px;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            position: relative;
+            filter: drop-shadow(0 8px 16px rgba(0,0,0,0.35));
+        }
+
+        .pm3-peccymon::after {
+            content: "";
+            position: absolute;
+            inset: 12px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255,203,5,0.22), rgba(42,75,155,0) 70%);
+            z-index: 0;
+        }
+
+        .pm3-peccymon svg {
+            position: relative;
+            z-index: 1;
+            width: 108px;
+            height: 108px;
+            overflow: visible;
+        }
+
+        .pm3-peccymon-badge {
+            position: absolute;
+            right: -4px;
+            bottom: 8px;
+            z-index: 2;
+            min-width: 34px;
+            height: 34px;
+            padding: 0 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 999px;
+            font-size: 10px;
+            font-weight: 1000;
+            letter-spacing: 0.8px;
+            color: #fff8dc;
+            background: linear-gradient(180deg, #4168d4, #1d3474);
+            border: 2px solid #ffcb05;
+            box-shadow: 0 3px 0 #12224d;
+            text-transform: uppercase;
+        }
+
+        .pm3-header-chip {
+            margin-top: 2px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background: rgba(14, 25, 64, 0.95);
+            border: 1px solid #3858b8;
+            color: #d6e4ff;
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 0.85px;
+            text-transform: uppercase;
+            box-shadow: inset 0 0 0 1px rgba(255,255,255,0.05);
+        }
+
+        .pm3-header-chip::before {
+            content: "";
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: linear-gradient(to bottom, #ef4444 0 46%, #ffffff 46% 54%, #1f2937 54% 62%, #ffffff 62% 100%);
+            box-shadow: 0 0 0 2px #ffcb05;
+            flex-shrink: 0;
+        }
+
+        #pm3-layout {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 16px;
+            max-width: 1200px;
+            margin: auto;
+        }
+    </style>
+
+<style>
+body.pokedex-mode {
+    background:
+        radial-gradient(circle at top left, rgba(59,130,246,0.16), transparent 28%),
+        radial-gradient(circle at top right, rgba(250,204,21,0.10), transparent 24%),
+        linear-gradient(180deg, #070b16 0%, #09111f 100%);
+}
+body.pokedex-mode::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 28px 28px;
+    opacity: .2;
+}
+#pm3-header {
+    max-width: 1200px;
+    margin: 0 auto 20px;
+    padding: 16px 20px 20px;
+    border: 2px solid #2d4ea1;
+    border-radius: 20px;
+    background: linear-gradient(160deg, rgba(11,20,45,.94), rgba(15,26,56,.96));
+    box-shadow: 0 12px 32px rgba(0,0,0,.28), inset 0 0 0 1px rgba(255,255,255,.04);
+}
+#pm3-header::before {
+    content: "POKÉDEX MODE";
+    position: absolute;
+    top: -12px;
+    left: 22px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #facc15, #e59d00);
+    color: #182953;
+    font-size: 11px;
+    font-weight: 1000;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 0 #7a5200;
+}
+.pokedex-subgrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+    width: min(100%, 520px);
+}
+.pokedex-chip {
+    padding: 8px 10px;
+    border-radius: 12px;
+    border: 1px solid #3558b8;
+    background: rgba(8,15,35,.75);
+    color: #c9dbff;
+    font-size: 11px;
+    line-height: 1.2;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.04);
+}
+.pokedex-chip b {
+    display: block;
+    margin-bottom: 2px;
+    color: #ffcb05;
+    font-size: 10px;
+    letter-spacing: .8px;
+    text-transform: uppercase;
+}
+#pm3-left {
+    border: 2px solid #2d4ea1;
+    background: linear-gradient(165deg, #111a36, #131f43);
+    border-radius: 18px;
+    box-shadow: 0 10px 24px rgba(0,0,0,.22);
+}
+#pm3-left::before {
+    content: "FIELD KIT";
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    color: #8fb0ff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+#pm3-left { position: relative; }
+.pm3-card {
+    border: 2px solid #2d4ea1;
+    border-radius: 18px;
+    background: linear-gradient(160deg, #101936, #162246);
+    padding-top: 54px;
+}
+.pm3-card::before {
+    content: attr(data-entry);
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    color: #8fb0ff;
+    font-size: 12px;
+    font-weight: 1000;
+    letter-spacing: 1px;
+}
+.pm3-card-title {
+    position: absolute;
+    left: 14px;
+    top: 12px;
+    margin: 0;
+    max-width: calc(100% - 132px);
+}
+.pm3-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: -2px 0 12px;
+}
+.pm3-card-meta span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: .75px;
+    text-transform: uppercase;
+    border: 1px solid rgba(255,255,255,.08);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.03);
+}
+.pm3-card-meta .type { background: rgba(37,99,235,.20); color: #b8d4ff; }
+.pm3-card-meta .ability { background: rgba(245,158,11,.18); color: #ffe2a6; }
+.pm3-card-meta .rarity { background: rgba(168,85,247,.18); color: #e9d5ff; }
+.pm3-card-desc {
+    margin-bottom: 12px;
+    color: #98aecd;
+    font-size: 11px;
+    line-height: 1.4;
+}
+.pm3-btn {
+    border-radius: 999px;
+    padding: 8px 12px;
+    font-weight: 800;
+    border: 1px solid #4567c7;
+    background: linear-gradient(180deg, #1a2a57, #152144);
+}
+.pm3-btn:hover {
+    background: linear-gradient(180deg, #ffda57, #f5b400);
+    color: #152144;
+    border-color: #ffda57;
+}
+#pm3-multi-textarea,
+.pm3-generator-row select,
+.pm3-qty-row input[type=text],
+.pm3-field input[type=text] {
+    border-color: #4365c5;
+    background: #0b1530;
+}
+@media (max-width: 820px) {
+    .pokedex-subgrid { grid-template-columns: 1fr; }
+    .pm3-card-title { max-width: calc(100% - 90px); }
+}
+</style>
+
+    <style>
+        #pm3-left {
+            background: linear-gradient(160deg, #12122a, #1a1a35);
+            border: 1px solid #2a2a50;
+            border-radius: 12px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            height: fit-content;
+        }
+
+        .pm3-panel-title,
+        .pm3-card-title {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+            padding: 9px 18px 9px 18px;
+            border-radius: 999px;
+            background: linear-gradient(180deg, #ffd84e 0%, #ffbf1f 52%, #f19f00 100%);
+            color: #1f3270;
+            font-size: 13px;
+            font-weight: 1000;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 0 #9d6200, 0 0 0 3px #2a4b9b, inset 0 1px 0 rgba(255,255,255,0.35);
+            text-shadow: 0 1px 0 rgba(255,255,255,0.4);
+        }
+
+        .pm3-panel-title::before,
+        .pm3-card-title::before {
+            content: "";
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background:
+                linear-gradient(to bottom, #ef4444 0 46%, #ffffff 46% 54%, #1f2937 54% 62%, #ffffff 62% 100%);
+            box-shadow: 0 0 0 2px #1f3270;
+            flex-shrink: 0;
+        }
+
+        .pm3-panel-title small,
+        .pm3-card-title small {
+            font-size: 10px;
+            letter-spacing: 0.8px;
+            color: #3858b8;
+            font-weight: 900;
+            margin-left: 2px;
+            padding: 2px 7px;
+            border-radius: 999px;
+            background: rgba(255,255,255,0.45);
+            border: 1px solid rgba(42,75,155,0.2);
+        }
+
+        .pm3-checkbox-row {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .pm3-checkbox-row label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            color: #ccc;
+            font-size: 12px;
+        }
+
+        .pm3-checkbox-row input[type=checkbox] {
+            accent-color: #FF9900;
+            width: 14px;
+            height: 14px;
+        }
+
+        .pm3-field {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .pm3-field label {
+            font-size: 11px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .pm3-field small {
+            font-size: 10px;
+            color: #555;
+        }
+
+        .pm3-field input[type=text] {
+            background: #0d0d20;
+            border: 1px solid #2a2a50;
+            border-radius: 6px;
+            color: #eee;
+            padding: 6px 10px;
+            font-size: 12px;
+            font-family: monospace;
+            width: 100%;
+            transition: border-color 0.2s;
+        }
+
+        .pm3-field input[type=text]:focus {
+            outline: none;
+            border-color: #FF9900;
+        }
+
+        #pm3-print-btn {
+            background: linear-gradient(to bottom, #FF9900, #cc7a00);
+            border: none;
+            border-radius: 8px;
+            color: #0a0a14;
+            font-weight: 900;
+            font-size: 14px;
+            padding: 10px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.2s;
+            letter-spacing: 0.5px;
+        }
+
+        #pm3-print-btn:hover {
+            background: linear-gradient(to bottom, #ffb733, #FF9900);
+            box-shadow: 0 0 12px rgba(255,153,0,0.4);
+        }
+
+        #pm3-print-btn:active {
+            transform: scale(0.98);
+        }
+
+        /* UPDATED: Mode toggle styling with visual feedback */
+        .pm3-mode-toggle {
+            display: flex;
+            background: #0d0d20;
+            border-radius: 6px;
+            padding: 2px;
+            border: 1px solid #2a2a50;
+            margin-bottom: 12px;
+        }
+
+        .pm3-mode-btn {
+            flex: 1;
+            padding: 6px 0;
+            text-align: center;
+            font-size: 11px;
+            font-weight: 700;
+            border: none;
+            background: transparent;
+            color: #71717a;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all 0.2s;
+            font-family: inherit;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .pm3-mode-btn.active {
+            background: #3b82f6;
+            color: #fff;
+        }
+
+        /* ADDED: Hidden canvas for text-to-image conversion */
+        #textCanvas {
+            display: none;
+        }
+    </style>
+
+    <style>
+        #pm3-right {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .pm3-card {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(160deg, #12122a, #1a1a35);
+            border: 1px solid #2a2a50;
+            border-radius: 14px;
+            padding: 14px 16px;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.18);
+            transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+        }
+
+       .pm3-card:hover {
+            transform: translateY(-1px);
+            border-color: #3f5fbf;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.24);
+        }
+
+        .pm3-card::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 120px;
+            height: 120px;
+            background: radial-gradient(circle at top right, rgba(255, 203, 5, 0.14), transparent 65%);
+            pointer-events: none;
+        }
+
+        .pm3-card-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .pm3-btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .pm3-btn {
+            background: linear-gradient(to bottom, #1e1e3e, #161628);
+            border: 1px solid #3a3a60;
+            border-radius: 6px;
+            color: #e0e0e0;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 7px 12px;
+            cursor: pointer;
+            transition: all 0.15s;
+            white-space: nowrap;
+        }
+
+        .pm3-btn:hover {
+            background: linear-gradient(to bottom, #FF9900, #cc7a00);
+            border-color: #FF9900;
+            color: #0a0a14;
+            box-shadow: 0 0 8px rgba(255,153,0,0.3);
+        }
+
+        .pm3-btn:active {
+            transform: scale(0.97);
+        }
+
+        .pm3-generator-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+
+        .pm3-generator-row select {
+            background: #0d0d20;
+            border: 1px solid #2a2a50;
+            border-radius: 6px;
+            color: #eee;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        .pm3-generator-row select:focus {
+            outline: none;
+            border-color: #FF9900;
+        }
+
+        .pm3-preview {
+            font-size: 11px;
+            color: #888;
+            margin-bottom: 8px;
+            font-family: monospace;
+        }
+
+        .pm3-preview span {
+            color: #FF9900;
+        }
+
+        .pm3-qty-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pm3-qty-row input[type=text] {
+            background: #0d0d20;
+            border: 1px solid #2a2a50;
+            border-radius: 6px;
+            color: #eee;
+            padding: 6px 10px;
+            font-size: 12px;
+            font-family: monospace;
+            width: 60px;
+        }
+
+        .pm3-qty-row input[type=text]:focus {
+            outline: none;
+            border-color: #FF9900;
+        }
+
+        #pm3-multi-textarea {
+            width: 100%;
+            height: 100px;
+            background: #0d0d20;
+            border: 1px solid #2a2a50;
+            border-radius: 6px;
+            color: #eee;
+            padding: 8px 10px;
+            font-size: 12px;
+            font-family: monospace;
+            resize: vertical;
+            margin-bottom: 8px;
+        }
+
+        #pm3-multi-textarea:focus {
+            outline: none;
+            border-color: #FF9900;
+        }
+
+        #pm3-toast {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #1a1a35;
+            border: 1px solid #FF9900;
+            border-radius: 8px;
+            padding: 10px 16px;
+            font-size: 12px;
+            color: #FF9900;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        #pm3-toast.show {
+            opacity: 1;
+        }
+    </style>
+
+<script>
+    var webuiport = 5965;
+
+    function genId() {
+        var id = "";
+        for (var i = 0; i < 10; i++)
+            id += Math.floor(Math.random() * 9);
+        return id;
+    }
+
+    function asciihex(str) {
+        var text = "";
+        for (var i = 0, l = str.length; i < l; i++) {
+            var hex = Number(str.charCodeAt(i)).toString(16);
+            text += hex;
+        }
+        return text;
+    }
+
+    // UPDATED: Enhanced getStatus function with better error handling
+    function getStatus(url, funcvalid, funcinvalid) {
+        var xmlhttp = new XMLHttpRequest();
+        xmlhttp.onreadystatechange = function() {
+            if (xmlhttp.readyState == 4) {
+                if (xmlhttp.status == 200) {
+                    // Check if response contains "valid" or just assume success on 200
+                    if (xmlhttp.responseText == "valid" || xmlhttp.responseText.indexOf("success") !== -1 || xmlhttp.responseText == "") {
+                        funcvalid();
+                    } else {
+                        funcinvalid(xmlhttp.responseText);
+                    }
+                } else {
+                    funcinvalid("HTTP " + xmlhttp.status);
+                }
+            }
+        };
+        try {
+            xmlhttp.open("GET", url, true);
+            xmlhttp.send();
+        } catch(e) {
+            funcinvalid(e.message);
+        }
+    }
+
+    // UPDATED: Better error messages
+    function printFailed(errorMsg) {
+        showToast("Print failed: " + (errorMsg || "Check your printer"));
+    }
+
+    function quietPrintFailed() {
+        console.log("Print failed silently.");
+    }
+
+    function showToast(msg) {
+        var toast = document.getElementById("pm3-toast");
+        toast.textContent = msg;
+        toast.classList.add("show");
+        setTimeout(function() {
+            toast.classList.remove("show");
+        }, 3000);
+    }
+
+    function trimField(val) {
+        var cb = document.getElementById("nowhitespace");
+        if (cb && cb.checked) return val.trim();
+        return val;
+    }
+
+    // ADDED: Function to get current active mode
+    function getCurrentMode() {
+        var activeBtn = document.querySelector('.pm3-mode-btn.active');
+        return activeBtn ? activeBtn.getAttribute('data-mode') : 'print';
+    }
+
+    // ADDED: Function to convert text to image using canvas
+    function textToImageBase64(text, maxWidth) {
+        var canvas = document.getElementById('textCanvas');
+        if (!canvas) {
+            canvas = document.createElement('canvas');
+            canvas.id = 'textCanvas';
+            canvas.style.display = 'none';
+            document.body.appendChild(canvas);
+        }
+        
+        var ctx = canvas.getContext('2d');
+        
+        // Calculate font size based on text length (smaller text = bigger font)
+        var baseFontSize = 120;
+        var textLength = text.length;
+        var fontSize = textLength > 20 ? Math.max(40, baseFontSize - (textLength * 2)) : baseFontSize;
+        
+        ctx.font = 'bold ' + fontSize + 'px Arial';
+        var metrics = ctx.measureText(text);
+        var textWidth = metrics.width;
+        var textHeight = fontSize * 1.2;
+        
+        // Set canvas size with padding
+        var padding = 40;
+        canvas.width = Math.min(maxWidth || 600, textWidth + padding * 2);
+        canvas.height = textHeight + padding * 2;
+        
+        // Fill background (white)
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        
+        // Draw text (black, centered)
+        ctx.fillStyle = '#000000';
+        ctx.font = 'bold ' + fontSize + 'px Arial';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(text, canvas.width / 2, canvas.height / 2);
+        
+        // Return base64 without the data:image/png;base64, prefix
+        return canvas.toDataURL('image/png').split(',')[1];
+    }
+
+    // COMPLETELY REWRITTEN: Print label function with proper mode handling
+    function printlabel() {
+        var barcode = trimField(document.getElementById("barcodedata").value);
+        var text = trimField(document.getElementById("displaytext").value) || barcode;
+        var qty = document.getElementById("quantity").value;
+        var badgeId = document.getElementById("badgeid").value.trim();
+        var currentMode = getCurrentMode();
+        
+        if (!barcode) {
+            showToast("Please enter barcode data");
+            return;
+        }
+
+        if (currentMode === 'barcode') {
+            // BARCODE MODE: Print with barcode as before
+            getStatus(
+                "http://localhost:" + webuiport + "/printer?action=print&type=barcode&" +
+                "data=" + asciihex(barcode) + "&text=" + asciihex(text) +
+                "&quantity=" + qty + 
+                (badgeId ? "&badgeid=" + encodeURIComponent(badgeId) : "") +
+                "&seq=" + genId(),
+                function() { showToast("✓ Printed barcode: " + barcode); },
+                printFailed
+            );
+        } else {
+            // PRINT MODE: Convert text to image and send as image data
+            try {
+                var imageData = textToImageBase64(barcode, 600);
+                
+                getStatus(
+                    "http://localhost:" + webuiport + "/printer?action=print&type=image&" +
+                    "imagedata=" + imageData +
+                    "&quantity=" + qty + 
+                    (badgeId ? "&badgeid=" + encodeURIComponent(badgeId) : "") +
+                    "&seq=" + genId(),
+                    function() { showToast("✓ Printed text: " + barcode); },
+                    printFailed
+                );
+            } catch(e) {
+                showToast("Error creating image: " + e.message);
+            }
+        }
+        
+        document.getElementById("barcodedata").select();
+    }
+
+    // UPDATED: Print sticker function with mode detection
+    function printSticker(printString) {
+        printString = trimField(printString);
+        var badgeId = document.getElementById("badgeid").value.trim();
+        var qty = document.getElementById("quantity").value;
+        var currentMode = getCurrentMode();
+        
+        if (currentMode === 'barcode') {
+            // Barcode mode
+            getStatus(
+                "http://localhost:" + webuiport + "/printer?action=print&type=barcode&" +
+                "data=" + asciihex(printString) + "&text=" + asciihex(printString) +
+                "&quantity=" + qty + 
+                (badgeId ? "&badgeid=" + encodeURIComponent(badgeId) : "") +
+                "&seq=" + genId(),
+                function() { showToast("✓ Printed: " + printString); },
+                printFailed
+            );
+        } else {
+            // Print mode: text as image
+            try {
+                var imageData = textToImageBase64(printString, 600);
+                
+                getStatus(
+                    "http://localhost:" + webuiport + "/printer?action=print&type=image&" +
+                    "imagedata=" + imageData +
+                    "&quantity=" + qty + 
+                    (badgeId ? "&badgeid=" + encodeURIComponent(badgeId) : "") +
+                    "&seq=" + genId(),
+                    function() { showToast("✓ Printed: " + printString); },
+                    printFailed
+                );
+            } catch(e) {
+                showToast("Error: " + e.message);
+            }
+        }
+    }
+
+    // Quantity sticker always uses barcode (as it's a special format)
+    function printQuantitySticker() {
+        var val = document.getElementById("quantitySticker").value;
+        if (isNaN(val)) {
+            showToast("Please enter a valid number.");
+            return;
+        }
+        var barcode = "Quantity " + val;
+        var badgeId = document.getElementById("badgeid").value.trim();
+        
+        getStatus(
+            "http://localhost:" + webuiport + "/printer?action=print&type=barcode&" +
+            "data=" + asciihex(barcode) + "&text=" + asciihex(barcode) +
+            "&quantity=" + document.getElementById("quantity").value + 
+            (badgeId ? "&badgeid=" + encodeURIComponent(badgeId) : "") +
+            "&seq=" + genId(),
+            function() { showToast("✓ Printed: " + barcode); },
+            printFailed
+        );
+    }
+
+    // UPDATED: Bulk print with mode detection
+    function printBulk() {
+        var textArea = document.getElementById("pm3-multi-textarea");
+        var asins = textArea.value.split('\n');
+        var badgeId = document.getElementById("badgeid").value.trim();
+        var currentMode = getCurrentMode();
+        var printCount = 0;
+        
+        for (var i = 0; i < asins.length; i++) {
+            var a = asins[i].trim();
+            if (!a) continue;
+            
+            if (currentMode === 'barcode') {
+                getStatus(
+                    "http://localhost:" + webuiport + "/printer?action=print&type=barcode&" +
+                    "data=" + asciihex(a) + "&text=" + asciihex(a) +
+                    "&quantity=1" + 
+                    (badgeId ? "&badgeid=" + encodeURIComponent(badgeId) : "") +
+                    "&seq=" + genId(),
+                    function() { printCount++; },
+                    quietPrintFailed
+                );
+            } else {
+                try {
+                    var imageData = textToImageBase64(a, 600);
+                    getStatus(
+                        "http://localhost:" + webuiport + "/printer?action=print&type=image&" +
+                        "imagedata=" + imageData +
+                        "&quantity=1" + 
+                        (badgeId ? "&badgeid=" + encodeURIComponent(badgeId) : "") +
+                        "&seq=" + genId(),
+                        function() { printCount++; },
+                        quietPrintFailed
+                    );
+                } catch(e) {
+                    console.error("Error with item: " + a, e);
+                }
+            }
+        }
+        
+        textArea.value = "";
+        showToast("✓ Bulk print queued: " + asins.filter(function(x){return x.trim();}).length + " labels");
+    }
+
+    function KeyCheck(e) {
+        if (e.keyCode == 13) {
+            if (document.activeElement == document.getElementById('barcodedata') && document.getElementById("jumptoq").checked) {
+                setTimeout(function() {
+                    document.getElementById("quantity").value = "";
+                    document.getElementById("quantity").focus();
+                }, 10);
+            } else if (document.activeElement == document.getElementById('barcodedata')) {
+                if (document.getElementById("printafter").checked) printlabel();
+                else document.getElementById('barcodedata').select();
+            } else if (document.activeElement == document.getElementById('quantity') && document.getElementById("jumptoq").checked && document.getElementById("printafter").checked) {
+                printlabel();
+                setTimeout(function() {
+                    document.getElementById("barcodedata").value = "";
+                    document.getElementById("barcodedata").focus();
+                }, 10);
+            }
+        }
+    }
+</script>
+
+<script>
+    function dmgDropzonePreview() {
+        var day = document.getElementById("dmgDropzoneDay").value;
+        var preview = document.getElementById("dmgDropzonePreview");
+        if (day == "default") {
+            preview.innerHTML = "Please choose a day.";
+        } else {
+            preview.innerHTML = "<span>dz-P-Damages" + day + "</span>";
+        }
+    }
+
+    // Damage dropzone always uses barcode
+    function printDmgDropzoneSticker() {
+        var day = document.getElementById("dmgDropzoneDay").value;
+        if (day == "default") {
+            showToast("Please choose a day first.");
+            return;
+        }
+        var barcode = "dz-P-Damages" + day;
+        var badgeId = document.getElementById("badgeid").value.trim();
+        
+        getStatus(
+            "http://localhost:" + webuiport + "/printer?action=print&type=barcode&" +
+            "data=" + asciihex(barcode) + "&text=" + asciihex(barcode) +
+            "&quantity=" + document.getElementById("quantity").value + 
+            (badgeId ? "&badgeid=" + encodeURIComponent(badgeId) : "") +
+            "&seq=" + genId(),
+            function() { showToast("✓ Printed: " + barcode); },
+            printFailed
+        );
+    }
+
+    // UPDATED: Toggle mode function with proper event handling
+    function toggleMode(mode, event) {
+        var buttons = document.querySelectorAll('.pm3-mode-btn');
+        buttons.forEach(function(btn) {
+            btn.classList.remove('active');
+        });
+        if (event && event.target) {
+            event.target.classList.add('active');
+        }
+        
+        // Visual feedback
+        var modeText = mode === 'print' ? 'Print Mode (Text Only)' : 'Barcode Mode';
+        showToast("Switched to " + modeText);
+    }
+</script>
+
+<body class="pokedex-mode" onload="window.addEventListener('keydown', KeyCheck, false); dmgDropzonePreview();">
+
+<!-- ADDED: Hidden canvas for text-to-image conversion -->
+<canvas id="textCanvas"></canvas>
+
+<div id="pm3-toast"></div>
+
+<div id="pm3-header">
+    <div class="pm3-peccymon" aria-hidden="true">
+        <svg viewBox="0 0 120 120" role="img" aria-label="Peccy inspired mascot">
+            <path d="M24 16 Q24 8 34 8 H83 Q94 8 97 20 L100 86 Q100 97 88 99 H73 Q72 110 60 111 Q48 110 47 99 H33 Q21 97 21 85 Z" fill="#ffffff"/>
+            <path d="M28 18 Q28 12 36 12 H81 Q91 12 94 22 L97 84 Q97 93 86 95 H72 Q70 104 60 105 Q50 104 48 95 H36 Q25 93 25 83 Z" fill="#f2bb3b"/>
+            <ellipse cx="47" cy="39" rx="15" ry="20" fill="#fffdf8" stroke="#4d3345" stroke-width="1.7"/>
+            <ellipse cx="75" cy="41" rx="15" ry="20" fill="#fffdf8" stroke="#4d3345" stroke-width="1.7"/>
+            <ellipse cx="49" cy="46" rx="8.2" ry="12.2" fill="#4d3345"/>
+            <ellipse cx="77" cy="46" rx="8.2" ry="12.2" fill="#4d3345"/>
+            <path d="M34 65 C47 73, 63 74, 82 70" fill="none" stroke="#4d3345" stroke-width="4.6" stroke-linecap="round"/>
+            <path d="M80 69 L89 71 L83 77" fill="none" stroke="#4d3345" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22 63 C15 63, 13 70, 15 74 C18 79, 24 76, 25 71" fill="#f2bb3b"/>
+            <path d="M98 63 C105 63, 107 70, 105 74 C102 79, 96 76, 95 71" fill="#f2bb3b"/>
+            <path d="M26 66 H96 L93 88 H29 Z" fill="#5a3c53"/>
+            <circle cx="61" cy="77" r="11" fill="none" stroke="#f5f0e8" stroke-width="2"/>
+            <circle cx="53" cy="76" r="2.4" fill="none" stroke="#f5f0e8" stroke-width="1.3"/>
+            <circle cx="61" cy="74" r="2.4" fill="none" stroke="#f5f0e8" stroke-width="1.3"/>
+            <circle cx="69" cy="76" r="2.4" fill="none" stroke="#f5f0e8" stroke-width="1.3"/>
+            <path d="M53 79 V84 M61 77 V84 M69 79 V84" stroke="#f5f0e8" stroke-width="1.3" stroke-linecap="round"/>
+            <path d="M57 75 L61 73 L65 75" fill="none" stroke="#f5f0e8" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <div class="pm3-peccymon-badge">#025</div>
+    </div>
+    <div class="pm3-logo-wrap">
+        <div class="pm3-logo">Printmon 3</div>
+        <div class="pm3-tagline">Gotta Print 'Em All</div>
+        <div class="pm3-header-chip">Peccy Form · Warehouse Mascot</div>
+        <div class="pokedex-subgrid">
+            <div class="pokedex-chip"><b>Dex No.</b> #025</div>
+            <div class="pokedex-chip"><b>Type</b> Normal / Electric</div>
+            <div class="pokedex-chip"><b>Ability</b> Rapid Print</div>
+            <div class="pokedex-chip"><b>Role</b> Sticker Support</div>
+            <div class="pokedex-chip"><b>Nature</b> Helpful / Fast</div>
+            <div class="pokedex-chip"><b>Region</b> Fulfillment Center</div>
+        </div>
+    </div>
+</div>
+
+<div id="pm3-layout">
+    <div id="pm3-left">
+        <div class="pm3-panel-title">Print Controls <small>Trainer Kit</small></div>
+        <div class="pm3-card-desc">Core commands for barcode capture, quantity control, and fast label deployment in the field.</div>
+
+        <!-- UPDATED: Mode toggle with proper onclick handlers -->
+        <div class="pm3-mode-toggle">
+            <button class="pm3-mode-btn active" data-mode="print" onclick="toggleMode('print', event)">Print Mode</button>
+            <button class="pm3-mode-btn" data-mode="barcode" onclick="toggleMode('barcode', event)">Barcode Mode</button>
+        </div>
+
+        <div class="pm3-checkbox-row">
+            <label>
+                <input id="printafter" type="checkbox" checked>
+                Print after scanning
+            </label>
+            <label>
+                <input id="jumptoq" type="checkbox">
+                Jump to quantity
+            </label>
+            <label>
+                <input id="nowhitespace" type="checkbox" checked>
+                Trim whitespace
+            </label>
+        </div>
+
+        <div class="pm3-field">
+            <label>Badge ID (Optional)</label>
+            <small>Scan your badge to add ID to all labels</small>
+            <input maxlength="20" id="badgeid" type="text" placeholder="Scan badge here...">
+        </div>
+
+        <div class="pm3-field">
+            <label>Scan or Enter Barcode Data</label>
+            <small>Max 43 characters</small>
+            <input maxlength="43" id="barcodedata" type="text" placeholder="Scan or type here...">
+        </div>
+
+        <div class="pm3-field">
+            <label>Display Text (Barcode Mode Only)</label>
+            <input maxlength="43" id="displaytext" type="text" placeholder="Optional display text...">
+        </div>
+
+        <div class="pm3-field">
+            <label>Quantity</label>
+            <small>Max 500</small>
+            <input maxlength="3" id="quantity" value="1" type="text">
+        </div>
+
+        <button id="pm3-print-btn" type="button" onclick="printlabel();">
+            Print Label
+        </button>
+    </div>
+
+    <div id="pm3-right">
+
+        <div class="pm3-card-row">
+            <div class="pm3-card" data-entry="#001">
+                <div class="pm3-card-title">Station Setup and Tote Stickers <small>Base Forms</small></div>
+                <div class="pm3-card-meta"><span class="type">Type: Normal</span><span class="ability">Ability: Quick Start</span><span class="rarity">Entry: Common</span></div>
+                <div class="pm3-card-desc">Starter labels for station prep, receive flow, and tote identity. Reliable first picks for everyday use.</div>
+                <div class="pm3-btn-group">
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Inbound Receive</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Problem Receive</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">ATAC</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Received Damages</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Needs Prep Receive</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Ready to Receive</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">pkTRANSPrep</button>
+                </div>
+            </div>
+
+            <div class="pm3-card" data-entry="#002">
+                <div class="pm3-card-title">Prep Related <small>Support Moves</small></div>
+                <div class="pm3-card-meta"><span class="type">Type: Support</span><span class="ability">Ability: Re-Sticker</span><span class="rarity">Entry: Utility</span></div>
+                <div class="pm3-card-desc">Recovery tools for missing identifiers, bagging needs, and prep rescue situations before items go forward.</div>
+                <div class="pm3-btn-group">
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Needs ASINs</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Needs X-Stickers</button>
+                    <button class="pm3-btn" onclick="printSticker('ASINs do not scan'); printSticker('Please Re-Sticker');">ASINs do not scan, Please Re-Sticker</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Needs Bagging</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Needs Bubble Wrap</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="pm3-card-row">
+            <div class="pm3-card" data-entry="#003">
+                <div class="pm3-card-title">Damage Related <small>Heavy Hitters</small></div>
+                <div class="pm3-card-meta"><span class="type">Type: Fighting</span><span class="ability">Ability: Damage Callout</span><span class="rarity">Entry: Rare</span></div>
+                <div class="pm3-card-desc">High impact callouts for broken sets, liquid damage, glass hazards, and direct route handling.</div>
+                <div class="pm3-btn-group">
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Damaged</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Item orphaned from Set</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Broken Set</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Liquid Damages</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">CAUTION: BROKEN GLASS</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">DO NOT OPEN</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">dz-S-T-Damage</button>
+                     <button class="pm3-btn" onclick="printSticker(this.innerHTML);">dz-P-ProbRecDamages</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Defective - Problem Solve</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Waiting for Flip</button>
+                </div>
+            </div>
+
+            <div class="pm3-card" data-entry="#004">
+                <div class="pm3-card-title">Misc and AA Communication <small>Status Effects</small></div>
+                <div class="pm3-card-meta"><span class="type">Type: Psychic</span><span class="ability">Ability: Team Alert</span><span class="rarity">Entry: Uncommon</span></div>
+                <div class="pm3-card-desc">Communication driven effects that keep associates informed about special handling, scans, and uncommon flows.</div>
+                <div class="pm3-btn-group">
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Received Non-Con</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">True Mis-ship</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Hazmat</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Scan csX</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Scan frX</button>
+                    <button class="pm3-btn" onclick="printSticker(this.innerHTML);">Scan FBA</button>
+                    <button class="pm3-btn" onclick="printSticker('Open internal boxes'); printSticker('Scan items inside');">Open internal boxes, Scan items inside</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="pm3-card-row">
+            <div class="pm3-card" data-entry="#005">
+                <div class="pm3-card-title">Damage Dropzone Generator <small>Zone Summon</small></div>
+                <div class="pm3-card-meta"><span class="type">Type: Ground</span><span class="ability">Ability: Zone Forge</span><span class="rarity">Entry: Technical</span></div>
+                <div class="pm3-card-desc">Summons the correct damage dropzone sticker based on the selected day for fast floor deployment.</div>
+                <div class="pm3-generator-row">
+                    <select id="dmgDropzoneDay" onchange="dmgDropzonePreview();">
+                        <option selected disabled value="default">Choose Day</option>
+                        <option value="Sun">Sunday</option>
+                        <option value="Mon">Monday</option>
+                        <option value="Tue">Tuesday</option>
+                        <option value="Wed">Wednesday</option>
+                        <option value="Thu">Thursday</option>
+                        <option value="Fri">Friday</option>
+                        <option value="Sat">Saturday</option>
+                    </select>
+                </div>
+                <div class="pm3-preview">Preview: <span id="dmgDropzonePreview">Please choose a day.</span></div>
+                <button class="pm3-btn" onclick="printDmgDropzoneSticker();">Print Damage Dropzone Sticker</button>
+            </div>
+
+            <div class="pm3-card" data-entry="#006">
+                <div class="pm3-card-title">Item Quantity Sticker <small>Counter Move</small></div>
+                <div class="pm3-card-meta"><span class="type">Type: Steel</span><span class="ability">Ability: Count Lock</span><span class="rarity">Entry: Precision</span></div>
+                <div class="pm3-card-desc">Simple but clutch. Locks in visible quantity callouts for cleaner handling and faster verification.</div>
+                <div class="pm3-qty-row">
+                    <span>Quantity</span>
+                    <input maxlength="3" id="quantitySticker" value="1" type="text">
+                </div>
+                <br>
+                <button class="pm3-btn" onclick="printQuantitySticker();">Print Quantity Sticker</button>
+            </div>
+        </div>
+
+        <div class="pm3-card" data-entry="#007">
+            <div class="pm3-card-title">Multiple ASIN Printer <small>Multi Cast</small></div>
+            <div class="pm3-card-meta"><span class="type">Type: Electric</span><span class="ability">Ability: Chain Print</span><span class="rarity">Entry: Epic</span></div>
+            <div class="pm3-card-desc">Bulk mode for repeated casts. Paste a whole list and fire off multiple labels in a single combo.</div>
+            <textarea id="pm3-multi-textarea" placeholder="Scan or paste barcodes here, one per line..."></textarea>
+            <button class="pm3-btn" onclick="printBulk();">Print Multiple Labels</button>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
